@@ -1,20 +1,20 @@
 ---
-title: Video Example
+title: 视频示例
 published: 2021-12-02
-description: This post demonstrates how to embed video in a blog post.
-tags: [Markdown, Video]
-category: Examples
+description: 本文演示如何在博客文章中嵌入视频。
+tags: [Markdown, 视频]
+category: 示例
 draft: false
 ---
 
 
-## Instructions
+## 说明
 
-Just copy the embed code from YouTube or other platforms, and paste it in the markdown file as below:
+只需从 YouTube 或其他平台复制嵌入代码，然后粘贴到 Markdown 文件中，如下所示：
 
 ```yaml
 ---
-title: Include Video in the Post
+title: 在文章中包含视频
 published: 2023-10-19
 // ...
 ---
@@ -23,7 +23,7 @@ published: 2023-10-19
 ```
 
 
-## Examples
+## 示例
 
 ### YouTube
 

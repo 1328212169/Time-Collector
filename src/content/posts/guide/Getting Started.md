@@ -1,58 +1,58 @@
 ---
-title: Guide for Template - Getting Started
+title: 模板指南 - 入门指南
 published: 2001-10-02
-description: "How to use this blog template."
+description: "如何使用这个博客模板。"
 cover: "./cover.jpg"
 coverInContent: false
 pinned: true
 tags: []
 category:
-    - Guides:
-        - Getting Started
+    - 指南:
+        - 入门指南
 draft: false
 ---
 
 
-Tip: For the things that are not mentioned in this guide, you may find the answers in the [Astro Docs](https://docs.astro.build/).
+提示：本指南中未提及的内容，您可以在 [Astro 文档](https://docs.astro.build/) 中找到答案。
 
 
-## Front-matter of Posts
+## 文章的 Front-matter
 
 ```yaml
 ---
-title: My First Blog Post
+title: 我的第一篇博客文章
 published: 2020-02-02
-description: This is the first post of my new Astro blog.
+description: 这是我的新 Astro 博客的第一篇文章。
 cover: ./cover.jpg
 coverInContent: false
 tags: []
-category: Guides
+category: 指南
 comment: true
 draft: false
 ---
 ```
 
 
-| Attribute        | Description      |
-|------------------|------------------|
-| `title`          | The title of the post. |
-| `published`      | The date the post was published. |
-| `pinned`         | Whether this post is pinned to the top of the post list. |
-| `description`    | A short description of the post. Displayed on index page. |
-| `cover`          | The cover image path of the post. <br/>1. Start with `http://` or `https://`: For web image <br/>2. Start with `/`: For image in `public` dir <br/>3. With none of the prefixes: Relative to the markdown file |
-| `coverInContent` | Whether to show the cover image in the post content. |
-| `tags`           | The tags of the post. |
-| `category`       | The category of the post <br/>1. Single category: `category: Guides` <br/>2. Multi-category: `category: [Guides, Getting Started]` |
-| `licenseName`    | The license name for the post content. |
-| `author`         | The author of the post. |
-| `sourceLink`     | The source link or reference for the post content. |
-| `comment`        | Whether to enable comment for this post. Default is `true`. |
-| `draft`          | If this post is still a draft, which won't be displayed. |
+| 属性              | 描述                                                                 |
+|------------------|----------------------------------------------------------------------|
+| `title`          | 文章标题。                                                              |
+| `published`      | 文章发布日期。                                                          |
+| `pinned`         | 是否将文章固定在文章列表顶部。                                            |
+| `description`    | 文章的简短描述，显示在首页。                                               |
+| `cover`          | 文章封面图片路径。<br/>1. 以 `http://` 或 `https://` 开头：网络图片<br/>2. 以 `/` 开头：位于 `public` 目录的图片<br/>3. 无前缀：相对于 Markdown 文件的路径 |
+| `coverInContent` | 是否在文章内容中显示封面图片。                                             |
+| `tags`           | 文章标签。                                                               |
+| `category`       | 文章分类<br/>1. 单分类：`category: 指南`<br/>2. 多分类：`category: [指南, 入门指南]` |
+| `licenseName`    | 文章内容的许可证名称。                                                     |
+| `author`         | 文章作者。                                                               |
+| `sourceLink`     | 文章内容的来源链接或参考。                                                   |
+| `comment`        | 是否为此文章启用评论功能，默认为 `true`。                                   |
+| `draft`          | 如果文章仍处于草稿状态，则不会显示。                                          |
 
 
-## Where to Place the Post Files
+## 文章文件放置位置
 
-Your post files should be placed in `src/content/posts/` directory. You can also create sub-directories to better organize your posts and assets.
+您的文章文件应放置在 `src/content/posts/` 目录中。您也可以创建子目录来更好地组织您的文章和资源。
 
 ```
 src/content/posts/

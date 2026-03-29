@@ -115,7 +115,7 @@ async function processBangumiData(data: any, status: string) {
             }
 
             return {
-                title: item.subject?.name_cn || item.subject?.name || "Unknown Title",
+                title: item.subject?.name_cn || item.subject?.name || "未知标题",
                 status: status,
                 rating: rating,
                 cover: item.subject?.images?.medium || "/assets/anime/default.webp",

@@ -3,18 +3,18 @@ site:
     # 站点 URL（以斜杠结尾）
     siteURL: "https://twilight.spr-aachen.com/"
     # 站点标题
-    title: "Twilight"
+    title: "拾光者"
     # 站点副标题
-    subtitle: "Blog Template"
+    subtitle: "拾光者博客"
     # 语言配置
-    lang: "en"
+    lang: "zh"
     # 翻译配置
     translate:
         # 启用翻译功能
         enable: true
         # 翻译服务
         service: "client.edge"
-        # 显示语言选择下拉框
+        # 显示语言选择下拉框false
         showSelectTag: false
         # 自动检测用户语言
         autoDiscriminate: true
@@ -77,10 +77,10 @@ site:
                 # 在主页显示文本
                 enable: true
                 # 主标题
-                title: "Twilight"
+                title: "拾光者"
                 # 副标题，支持单个字符串或字符串数组
                 subtitle:
-                    - "Illuminate Our Paths"
+                    - "星光不问赶路人，时光不负有心人"
                 # 副标题打字机效果
                 typewriter:
                     # 启用副标题打字机效果
@@ -170,13 +170,13 @@ navbar:
             "Archive"
         - # 一级导航链接 - 展览 (自定义)
             # 导航名称
-            name: "Exhibition"
+            name: "展览"
             # 导航链接
             url: "/exhibition/"
             # 导航图标
             icon: "material-symbols:person"
             # 导航描述
-            description: "A collection of my creative works and experiences"
+            description: "我的创意作品和经历集合"
             # 子链接
             children:
                 - # 二级导航链接 - 项目 (预设)
@@ -258,9 +258,9 @@ profile:
     # 头像配置 (相对于 /public 目录)
     avatar: "/assets/images/avatar.jpg"
     # 信息配置
-    name: "Twilight"
+    name: "拾光者"
     # 简介配置
-    bio: "Hi"
+    bio: "你好"
     # 链接配置
     links:
         - # 链接示例
@@ -274,9 +274,9 @@ profile:
 # 公告配置
 announcement:
     # 公告标题
-    title: "Announcement"
+    title: "公告"
     # 公告内容
-    content: "Welcome to my blog!"
+    content: "欢迎来到我的博客！"
     # 允许用户关闭公告
     closable: true
     # 链接配置
@@ -284,7 +284,7 @@ announcement:
         # 启用链接
         enable: true
         # 链接文本
-        text: "Learn More"
+        text: "了解更多"
         # 链接 URL
         url: "/about/"
         # 是否外部链接
@@ -315,7 +315,7 @@ post:
             # 环境 ID
             envId: "https://twikoo.vercel.app"
             # 语言
-            lang: "en"
+            lang: "zh"
 
 # 页脚配置
 footer:
@@ -423,20 +423,20 @@ pio:
     # 对话框配置
     dialog:
         # 欢迎词
-        welcome: "Welcome!"
+        welcome: "欢迎！"
         # 触摸提示
         touch:
-            - "What are you doing?"
-            - "Stop touching me!"
-            - "Don't bully me like that!"
+            - "你在做什么？"
+            - "别碰我！"
+            - "别这样欺负我！"
             - "(｡í _ ì｡)"
         # 首页提示
-        home: "Click here to go back to homepage!"
+        home: "点击这里返回首页！"
         # 换装提示
         skin:
-            - "Want to see my new outfit?"
-            - "The new outfit looks great~"
+            - "想看我的新衣服吗？"
+            - "新衣服看起来很棒~"
         # 关闭提示
-        close: "See you next time~"
+        close: "下次见~"
         # 关于链接
         link: "https://nav.kungal.org"
